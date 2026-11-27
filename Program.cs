@@ -1,4 +1,5 @@
 ﻿// See https://aka.ms/new-console-template for more information
 Console.WriteLine("Hello, World! - updated");
 Console.WriteLine("This is a new line added to the program.");
+Console.WriteLine("Let's add another line to demonstrate changes.");
 
