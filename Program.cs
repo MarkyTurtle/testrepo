@@ -6,5 +6,6 @@ Console.WriteLine("Final *****line added for testing purposes.");
 // Change made on other branch
 Console.WriteLine("Yet  another changed line of text.");
 // Change made on other branch
-Console.WriteLine("Yet ****** another line of text.");
+Console.WriteLine("Yet another line of text.");
 //********8
+// Edited on Test 1
